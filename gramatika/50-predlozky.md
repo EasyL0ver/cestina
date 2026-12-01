@@ -13,6 +13,8 @@ Te same przyimki wymagają innego przypadku zależnie od pytania:
 
 Kierunek „do środka" to **do + genitiv** (do kina, do obchodu, do restaurace). Zob. [slovesa pohybu](14-slovesa-pohybu.md).
 
+Przyimki z innymi przypadkami: [genitiv](24-genitiv.md) (do, z, od, u, bez…), [dativ](25-dativ.md) (k, kvůli, díky…), [instrumentál](26-instrumental.md) (s, před, za, pod, nad, mezi).
+
 ## Předložky s akuzativem
 
 | Przyimek | Znaczenie | Przykład |

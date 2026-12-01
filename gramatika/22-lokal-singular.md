@@ -1,4 +1,4 @@
-# Lokál singuláru (6. pád, l. poj.)
+# Lokál (6. pád) – singulár i plurál
 
 Pytanie: **(o) kom? (o) čem? kde?**
 
@@ -106,5 +106,39 @@ Wyjątki: **pivo → o pivu**, **kuře → o kuřeti**, dítě → o dítěti.
 - ta naše malá dcera → o té naší malé dceři
 - ten tvůj drzý kolega → o tom tvém drzém kolegovi
 - to vaše dítě → o tom vašem dítěti
+
+## Lokál plurálu
+
+Te same przyimki: v, na, o, po, při.
+
+### Rzeczowniki
+
+| Rod | Końcówka | Przykład |
+|---|---|---|
+| M twardy (pán, hrad) | **-ech** | o studentech, v obchodech, na ostrovech, v hotelech |
+| M twardy na k, h, ch, g | **-ích** + wymiana | vlak → ve vlacích, roh → na rozích, Čech → o Češích, kluk → o klucích |
+| M miękki (muž, stroj) | **-ích** | o mužích, o učitelích, v počítačích, v pokojích |
+| Ž (žena) | **-ách** | v ženách, ve školách, v knihách, na fotkách |
+| Ž (růže, píseň) | **-ích** | v restauracích, na ulicích, v písních |
+| Ž (kost) | **-ech** | v místnostech, o kostech |
+| S (město) | **-ech** | ve městech, v autech, v divadlech |
+| S na **-ko, -ho, -cho** | **-ách** | jablko → v jablkách (też jablcích), Čechy → v Čechách |
+| S (moře, náměstí) | **-ích** | v mořích, na náměstích |
+| S (kuře) | **-atech** | o kuřatech, o zvířatech |
+
+Wymiany przed **-ích**: k → **c**, h → **z**, ch → **š**, g → **z**.
+
+Wyjątki: lidé → **o lidech**, přátelé → **o přátelích**, děti → **o dětech**, peníze → **o penězích**, oči → **v očích**, ruce → **v rukou**, nohy → **na nohou**.
+
+### Przymiotniki i zaimki
+
+| | pl. (wszystkie rodzaje) |
+|---|---|
+| twardy | **-ých** (o mladých) |
+| miękki | **-ích** (o moderních) |
+| ten | **těch** |
+| můj / náš | **mých / našich** |
+
+- o těch nových studentech, v našich starých městech, na mých fotkách
 
 Źródło wideo (końcówki -ovi/-i są takie same jak w dativie): [Kurz češtiny 50: Dativ – mužský rod životný](https://www.youtube.com/watch?v=WMwccFr_bi8)

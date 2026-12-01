@@ -1,5 +1,7 @@
 # Budoucí čas (czas przyszły)
 
+Wybór między *budu dělat* a *udělám* zależy od aspektu: [vid sloves](18-vid-slovesa.md).
+
 ## Imperfektivní futurum (czas przyszły niedokonany)
 
 **budu + bezokolicznik** (jak polskie „będę robić")

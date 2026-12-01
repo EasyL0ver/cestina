@@ -18,13 +18,18 @@ Notatki z lekcji czeskiego, uporządkowane do powtórek. Gramatyka według temat
 6. [Minulý čas](gramatika/15-minuly-cas.md)
 7. [Budoucí čas](gramatika/16-budouci-cas.md)
 8. [Zvratná slovesa: se, si](gramatika/17-zvratna-slovesa-se-si.md)
+9. [Vid: dokonavý × nedokonavý](gramatika/18-vid-slovesa.md)
 
 ### Pády (przypadki)
 
-1. [Akuzativ singuláru (4. pád)](gramatika/20-akuzativ-singular.md)
-2. [Nominativ a akuzativ plurálu (1. a 4. pád)](gramatika/21-nominativ-akuzativ-plural.md)
-3. [Lokál singuláru (6. pád)](gramatika/22-lokal-singular.md)
-4. [Vokativ (5. pád)](gramatika/23-vokativ.md)
+1. [Přehled pádů: tabulky koncovek](gramatika/19-prehled-padu.md)
+2. [Akuzativ singuláru (4. pád)](gramatika/20-akuzativ-singular.md)
+3. [Nominativ a akuzativ plurálu (1. a 4. pád)](gramatika/21-nominativ-akuzativ-plural.md)
+4. [Lokál singuláru a plurálu (6. pád)](gramatika/22-lokal-singular.md)
+5. [Vokativ (5. pád)](gramatika/23-vokativ.md)
+6. [Genitiv (2. pád)](gramatika/24-genitiv.md)
+7. [Dativ (3. pád)](gramatika/25-dativ.md)
+8. [Instrumentál (7. pád)](gramatika/26-instrumental.md)
 
 ### Zájmena (zaimki)
 
@@ -41,9 +46,10 @@ Notatki z lekcji czeskiego, uporządkowane do powtórek. Gramatyka według temat
 2. [Vazby sloves (rekcja)](gramatika/51-vazby-sloves.md)
 3. [Spojky](gramatika/52-spojky.md)
 
-### Čas
+### Čas a čísla
 
 1. [Kolik je hodin, dny, části dne](gramatika/60-cas-hodiny-dny.md)
+2. [Číslovky: základní, řadové, data](gramatika/61-cislovky.md)
 
 ## Slovíčka
 
